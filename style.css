@@ -12,9 +12,10 @@ body {
   height: 400px;
   width: 400px;
   position: absolute;
-  left: 50%;
-  bottom: 0px;
-  transform: translate(-50%, -50%);
+  justify-content: bottom center; /* horizontal center */
+  align-items: flex-end;
+  bottom: 0;
+  right: 25%;
   margin: 0 auto;
 }
 
